@@ -841,3 +841,21 @@ subwrench traffic report 2026-12-14
 
 ---- Telegram bot ---- (no local db; run stats on the bot server)
 ---
+
+subwrench traffic report 2026-12-15
+
+---- npm downloads ----
+  subwrench-core day:    10  week:    23  month:     68  mom-trend:+204%
+  subwrench-cli  day:    15  week:    29  month:     76  mom-trend:+262%
+  subwrench-mcp  day:     8  week:    20  month:     55  mom-trend:+180%
+  subwrench-bot: not published yet
+  TOTAL          week: 72  ##############......
+
+---- npm dependents ----
+  subwrench-core: 221995 packages depend on it
+
+---- GitHub ----
+  repo not found / private
+
+---- Telegram bot ---- (no local db; run stats on the bot server)
+---
